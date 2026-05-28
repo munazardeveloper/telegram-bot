@@ -1,0 +1,23 @@
+{
+  "name": "telegram-info-bot",
+  "version": "1.0.0",
+  "description": "Bot Telegram sederhana untuk memberikan info",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "cuaca": "node examples/bot-cuaca.js",
+    "crypto": "node examples/bot-crypto.js",
+    "api": "node examples/bot-api-sendiri.js",
+    "lengkap": "node examples/bot-lengkap.js",
+    "payment": "node examples/bot-payment.js",
+    "payment:webhook": "node examples/bot-payment-webhook.js",
+    "wise": "node examples/bot-wise-vcc.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "dotenv": "^16.4.5",
+    "axios": "^1.7.2",
+    "tough-cookie": "^4.1.3",
+    "axios-cookiejar-support": "^4.0.7"
+  }
+}
